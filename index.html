@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Historias 24h</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top"><h1>Historias</h1></header>
+<main>
+  <div class="bar" id="bar" aria-label="Lista de historias"></div>
+  <input type="file" id="file" accept="image/*" hidden>
+  <div class="tools">
+    <label>Duración de las historias:
+      <select id="ttl">
+        <option value="86400000">24 horas</option>
+        <option value="30000">30 segundos (prueba)</option>
+        <option value="300000">5 minutos (prueba)</option>
+      </select>
+    </label>
+  </div>
+  <div id="msg" role="status"></div>
+</main>
+
+<div id="viewer" aria-modal="true" role="dialog">
+  <div id="stage">
+    <div id="prog"></div>
+    <div id="info"></div>
+    <button id="close" aria-label="Cerrar">×</button>
+  </div>
+</div>
+<script src="js.js"></script>
+</body>
+</html>
